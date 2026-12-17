@@ -1,5 +1,5 @@
 import React, { useState, useRef, useEffect } from "react";
-import QRCode from "qrcode.react";
+import { QRCodeSVG as QRCode } from "qrcode.react";
 import { CheckCircle2, XCircle, User, ShieldCheck } from "lucide-react";
 
 // Mock claim data
